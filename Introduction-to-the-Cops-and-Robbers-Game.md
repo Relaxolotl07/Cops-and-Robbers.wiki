@@ -21,4 +21,4 @@ Here are the things we had to keep in account:
 
 ## Solutions & Algorithm
 To handle the increased speed of the robber and provide an optimal strategy for the cops, we developed an algorithm:
-This algorithm took inspiration from the popular [Greedy Algorithm](https://en.wikipedia.org/wiki/Cop-win_graph) but is optimized to fit into the robber speed value of 2.
+This algorithm took inspiration from the popular [Greedy Algorithm](https://en.wikipedia.org/wiki/Cop-win_graph) but is optimized to fit into the robber speed value of 2. We used how the Greedy Algorithm's repetition to find and remove any 
