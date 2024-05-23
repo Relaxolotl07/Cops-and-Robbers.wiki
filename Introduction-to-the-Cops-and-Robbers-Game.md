@@ -1,0 +1,1 @@
+The Cops and Robbers game was first introduced in the early 1980s and is used to study graphs' properties and their different strategies. This game o
