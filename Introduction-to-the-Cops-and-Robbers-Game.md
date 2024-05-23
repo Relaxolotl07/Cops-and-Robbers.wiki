@@ -1,3 +1,4 @@
+# Introduction to the Cops and Robbers Game
 The game "Cops and Robbers," written in the early 1980s, is used to study and identify graph properties and the various strategies involved. The game is played on a finite graph composed of vertices and edges. The players in the game are the cops and a robber:
 
 Cops: They start at various vertices on the graph and move to adjacent vertices each turn.
@@ -7,5 +8,13 @@ Robber: The robber chooses its starting vertices after the cop chooses its start
 The goal for the cops is to capture the robber by moving to the vertex the robber occupies, while the robber aims to avoid capture indefinitely.
 
 ## Increasing Robber's Speed
-Usually, in the Cops and Robbers game, the cops and the robbers move at the same speed, one vertex per turn. However, we decided to create a new level of complexity and challenge, so we modified the game so that the robber's speed would move up to two vertices per turn. This significantly changes the strategies for cops to capture the robber successfully.
+Usually, in the Cops and Robbers game, the cops and the robbers move at the same speed, one vertex per turn. However, we decided to create a new level of complexity and challenge, so we modified the game so that the robber's speed would move up to two vertices per turn. This significantly changes the strategies the cops need to capture the robber successfully.
 
+## The Issue
+Here are the things we had to keep in account:
+
+1. Analyzing the Graph: The graph combines multiple elements, such as vertexes and edges. Therefore, we considered this while building our game. This played as an advantage to the cops as it gave them the ability to corner the robber and win the game. The graph is the fundamental way of representing the playing field and is influenced by both the cops and the robber.
+
+2. Increased Robber Speed: Since the robber's speed is increased to two vertices per turn, the game's complexity significantly increases. The cops must develop new strategies to anticipate and corner the robber's movements effectively.
+
+3. Optimal Moves for Cops: To counter the robber's increased speed, the cops must find new, efficient moves. This included calculating the shortest paths, taking into account the possible positions of the robber, and developing strategies to block or capture the robber.
