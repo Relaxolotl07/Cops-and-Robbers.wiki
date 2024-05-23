@@ -19,6 +19,6 @@ Here are the things we had to keep in account:
 
 3. Optimal Moves for Cops: To counter the robber's increased speed, the cops must find new, efficient moves. Including calculating the shortest paths, considering the robber's possible positions, and developing strategies to block or capture the robber.
 
-## Solutions
+## Solutions & Algorithm
 To handle the increased speed of the robber and provide an optimal strategy for the cops, we developed an algorithm:
 This algorithm took inspiration from the popular [Greedy Algorithm](https://en.wikipedia.org/wiki/Cop-win_graph) but is optimized to fit into the robber speed value of 2.
