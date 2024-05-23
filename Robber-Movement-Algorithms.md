@@ -1,4 +1,12 @@
-# Hunter's Algorithm
+# Robber Movement Algorithms
+
+***
+
+## Greedy Algorithm
+
+The algorithm uses vectors to determine the position farthest from all current cops. To do this, it weights the vectors by dividing by the norm ^ 2 to make the closest vectors weighted the highest. The sum of the vectors is then used to compute a direction for the robber to move in.
+
+## Hunter's Algorithm
 
 The algorithm checks possible future positions of the robber against the potential capture areas of the cops to make each move based on both the number of paths available (area) and the furthest distance away from itself (the time it is able to remain alive by moving in direction). 
 
