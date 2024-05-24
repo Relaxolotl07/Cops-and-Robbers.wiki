@@ -25,3 +25,6 @@ This algorithm took inspiration from the popular [Greedy Algorithm](https://en.w
 
 The algorithms used for the robber are covered in further detail here:
 [Robber Movement Algorithms](https://github.com/Relaxolotl07/Cops-and-Robbers/wiki/Robber-Movement-Algorithms)
+
+## How to Play
+First, enter the grid size you want to play in. This cannot be infinite. Simply type an integer. Next, enter the number of cops you would like to be on the grid (integer). Then, choose the simulation type. For turn-based, enter the maximum number of moves. For continuous, let your code run. After, enter the coordinates for cops and the robber. You then can choose between Manual Movement, Controlling the robber, Controlling the cops, Automatic Movement, or quitting the game. 
